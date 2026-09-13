@@ -1,4 +1,4 @@
-<!-- Header Typing Animation - Keep centered for visual appeal --> <div align="center"> <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=35&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&height=100&lines=%F0%9F%91%8B+Hi%2C+I%E2%80%99m+Ali+Tariq;%F0%9F%92%BB+Full+Stack+Developer;%F0%9F%A4%96+AI%2FML+Engineer;%E2%98%81%EF%B8%8F+Cloud+Engineer" /> </div>
+<!-- Header Typing Animation - Keep centered for visual appeal --> <div align="center"> <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=35&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&height=100&lines=%F0%9F%91%8B+Hi%2C+I%E2%80%99m+Abdul+Samad+Tariq;%F0%9F%92%BB+Full+Stack+Developer;%F0%9F%A4%96+AI%2FML+Engineer;%E2%98%81%EF%B8%8F+Cloud+Engineer" /> </div>
 ## 🚀 Tech Stack
 
 **Machine Learning & Deep Learning**  
